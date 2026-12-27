@@ -10,6 +10,7 @@
 - [**Freehostia**](https://freehostia.com/) — 250 MB disk, 6 GB monthly traffic, FTP access, PHP/MySQL, ad-free.
 - [**ByetHost**](https://byet.host/) — 5 GB disk, 100 GB bandwidth, FTP access, PHP/MySQL, free subdomains with NVMe Storage and 56 core CPUs.
 - [**GoogieHost**](https://googiehost.com/) — 1 GB disk, 100 GB bandwidth, MySQL database, cPanel, and a free subdomain.
+- [**PlankHot**](https://plankhot.xyz/) — 3 free static sites (20 MB each) on subdomains with HTTPS and GitHub login, Japan node, no ads and no card. Also Node.js hosting (3-day trial, then 1 USDT/month) and PHP/MariaDB virtual hosting (free first month, then 8 USDT/month).
 - [**x10Hosting**](https://x10hosting.com/) — 500 MB disk, “unlimited” bandwidth, PHP/MySQL, DirectAdmin access, cloud infrastructure.
 - [**FreeHostingNoAds**](https://www.freehostingnoads.net/) — 1 GB disk, 5 GB bandwidth, PHP/MySQL, **no ads**.
 - [**FreeWebHostingArea**](https://www.freewebhostingarea.com/) — 1.5 GB disk, 100 GB bandwidth, PHP/MySQL, FTP access.
